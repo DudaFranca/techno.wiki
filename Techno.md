@@ -1,0 +1,1 @@
+O Techno é apenas um projeto acadêmico para aprendizado do VUE. Esse projeto é o primeiro do modulo de VUE do curso da Origamid (https://www.origamid.com/curso/vue-js-completo)
